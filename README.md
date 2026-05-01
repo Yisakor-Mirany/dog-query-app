@@ -1,4 +1,4 @@
-# 🐶 Dog Query App
+# Dog Query App
 
 A React application built with Vite and TanStack Query that lets you explore dog breeds, facts, and groups using the public Dog API.
 
